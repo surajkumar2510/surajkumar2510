@@ -11,11 +11,11 @@ I'm a robotics engineer from India, currently doing an MS (by Research) in Robot
 
 ## Projects
 
-- [auv-docking-station](https://github.com/surajkumar2510/auv-docking-station): Small AUV and funnel-type underwater docking station designed in SolidWorks.
+- [underwater-glider-cfd](https://github.com/surajkumar2510/underwater-glider-cfd): Buoyancy-driven underwater glider: mechanical design, ANSYS Fluent CFD and 6-DOF dynamics in MATLAB/Simulink.
 - [uav-hydraulic-system-amesim](https://github.com/surajkumar2510/uav-hydraulic-system-amesim): UAV hydraulic system model in Simcenter Amesim: undercarriage, control surface actuators and PI tuning (DRDO–ADE project, IIT Madras). Best Paper, IEEE SPACE 2026.
 - [elrobot-6dof-arm](https://github.com/surajkumar2510/elrobot-6dof-arm): 3D-printed 6-DOF robotic arm with Feetech serial bus servos, ESP32 control and OpenCV hand-tracking teleoperation.
 - [ship-hull-cleaning-rov](https://github.com/surajkumar2510/ship-hull-cleaning-rov): Ship-hull cleaning and inspection ROV with magnetic wheels, NDT sensor and ROS telemetry.
-- [underwater-glider-cfd](https://github.com/surajkumar2510/underwater-glider-cfd): Buoyancy-driven underwater glider: mechanical design, ANSYS Fluent CFD and 6-DOF dynamics in MATLAB/Simulink.
+- [auv-docking-station](https://github.com/surajkumar2510/auv-docking-station): Small AUV and funnel-type underwater docking station designed in SolidWorks.
 - [waam-process-optimisation](https://github.com/surajkumar2510/waam-process-optimisation): Wire Arc Additive Manufacturing (WAAM) process optimisation and residual stress characterisation.
 
 ## Skills
