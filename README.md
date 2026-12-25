@@ -16,6 +16,7 @@ I'm a robotics engineer from India, currently doing an MS (by Research) in Robot
 - [ship-hull-cleaning-rov](https://github.com/surajkumar2510/ship-hull-cleaning-rov): Ship-hull cleaning and inspection ROV with magnetic wheels, NDT sensor and ROS telemetry.
 - [underwater-glider-cfd](https://github.com/surajkumar2510/underwater-glider-cfd): Buoyancy-driven underwater glider: mechanical design, ANSYS Fluent CFD and 6-DOF dynamics in MATLAB/Simulink.
 - [auv-docking-station](https://github.com/surajkumar2510/auv-docking-station): Small AUV and funnel-type underwater docking station designed in SolidWorks.
+- [waam-process-optimisation](https://github.com/surajkumar2510/waam-process-optimisation): Wire Arc Additive Manufacturing (WAAM) process optimisation and residual stress characterisation.
 
 ## Skills
 
